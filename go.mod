@@ -10,7 +10,7 @@ require (
 	github.com/nextmn/logrus-formatter v0.3.0
 	github.com/nextmn/rfc9433 v0.0.4
 	github.com/sirupsen/logrus v1.10.2
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.1
 	github.com/wmnsk/go-pfcp v0.0.24
 	go.yaml.in/yaml/v4 v4.0.0
 )
